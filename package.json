@@ -1,0 +1,40 @@
+{
+  "name": "velopact-guard",
+  "version": "1.0.0",
+  "description": "Zero-dependency (<15KB) prompt-injection firewall, PII/API-key redactor, and LLM token-cost guard for Node.js, Cloudflare Workers, Bun, and Browsers.",
+  "type": "module",
+  "main": "./dist/index.mjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "prompt-injection",
+    "ai-security",
+    "llm-guard",
+    "pii-redaction",
+    "mcp-security",
+    "cloudflare-workers",
+    "velopact",
+    "zero-dependency"
+  ],
+  "author": "Velopact <hello@velopact.com> (https://velopact.com)",
+  "license": "MIT",
+  "homepage": "https://velopact.com/p/ai-guard",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AliAdil55/velopact-guard.git"
+  }
+}
